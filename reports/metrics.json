@@ -1,0 +1,447 @@
+{
+  "profile": "full",
+  "scheme": "direct origin-frozen",
+  "origins": [
+    "2015-04-18",
+    "2015-05-30",
+    "2015-06-19"
+  ],
+  "summary_by_model": {
+    "lightgbm": {
+      "rmspe_mean": 0.12689011843869505,
+      "rmspe_std": 0.004523167045741857,
+      "n_folds": 3
+    },
+    "ridge_calendar": {
+      "rmspe_mean": 0.4352298146090241,
+      "rmspe_std": 0.018212064145576815,
+      "n_folds": 3
+    },
+    "seasonal_naive": {
+      "rmspe_mean": 0.2522540175616536,
+      "rmspe_std": 0.013885529193011562,
+      "n_folds": 3
+    },
+    "store_mean_naive": {
+      "rmspe_mean": 0.321000380812473,
+      "rmspe_std": 0.012148044826873768,
+      "n_folds": 3
+    },
+    "xgboost": {
+      "rmspe_mean": 0.1409022709092296,
+      "rmspe_std": 0.007685969185685222,
+      "n_folds": 3
+    }
+  },
+  "fold_metrics": [
+    {
+      "model": "lightgbm",
+      "rmspe": 0.1297191372081224,
+      "rmse": 982.7561537655216,
+      "mae": 699.4710531304326,
+      "bias_pct": -1.3871090749443438,
+      "n": 37060,
+      "origin": "2015-04-18"
+    },
+    {
+      "model": "xgboost",
+      "rmspe": 0.1344175295449404,
+      "rmse": 1008.0738968284372,
+      "mae": 721.273181620664,
+      "bias_pct": -1.1607396452122762,
+      "n": 37060,
+      "origin": "2015-04-18"
+    },
+    {
+      "model": "store_mean_naive",
+      "rmspe": 0.3073106297474562,
+      "rmse": 1811.296346454635,
+      "mae": 1375.0092043179236,
+      "bias_pct": 2.097988911975499,
+      "n": 37060,
+      "origin": "2015-04-18"
+    },
+    {
+      "model": "seasonal_naive",
+      "rmspe": 0.2679422747255864,
+      "rmse": 1906.6081471466791,
+      "mae": 1458.9309115848175,
+      "bias_pct": -0.588406022669546,
+      "n": 37060,
+      "origin": "2015-04-18"
+    },
+    {
+      "model": "ridge_calendar",
+      "rmspe": 0.416895225750883,
+      "rmse": 2917.8028276941964,
+      "mae": 2038.2129599814584,
+      "bias_pct": 3.189934815703424,
+      "n": 37060,
+      "origin": "2015-04-18"
+    },
+    {
+      "model": "lightgbm",
+      "rmspe": 0.12927778339577,
+      "rmse": 930.816925122265,
+      "mae": 632.8683788305884,
+      "bias_pct": 1.0190242556956168,
+      "n": 39628,
+      "origin": "2015-05-30"
+    },
+    {
+      "model": "xgboost",
+      "rmspe": 0.1493920427959716,
+      "rmse": 1105.992971308493,
+      "mae": 758.3012005722993,
+      "bias_pct": 0.9619846897476874,
+      "n": 39628,
+      "origin": "2015-05-30"
+    },
+    {
+      "model": "store_mean_naive",
+      "rmspe": 0.325196099885061,
+      "rmse": 2030.197067264891,
+      "mae": 1506.639305551597,
+      "bias_pct": 5.458102503707949,
+      "n": 39628,
+      "origin": "2015-05-30"
+    },
+    {
+      "model": "seasonal_naive",
+      "rmspe": 0.2415433821615008,
+      "rmse": 2006.056149795262,
+      "mae": 1454.781785185559,
+      "bias_pct": -1.505166099025978,
+      "n": 39628,
+      "origin": "2015-05-30"
+    },
+    {
+      "model": "ridge_calendar",
+      "rmspe": 0.4354773882467918,
+      "rmse": 2809.2019132463097,
+      "mae": 1953.7745202048932,
+      "bias_pct": 7.816498970451184,
+      "n": 39628,
+      "origin": "2015-05-30"
+    },
+    {
+      "model": "lightgbm",
+      "rmspe": 0.1216734347121927,
+      "rmse": 857.7707610421742,
+      "mae": 585.1953736563956,
+      "bias_pct": 1.2548307759213178,
+      "n": 40282,
+      "origin": "2015-06-19"
+    },
+    {
+      "model": "xgboost",
+      "rmspe": 0.1388972403867768,
+      "rmse": 960.7158818907708,
+      "mae": 669.9475468241232,
+      "bias_pct": 3.333851686398753,
+      "n": 40282,
+      "origin": "2015-06-19"
+    },
+    {
+      "model": "store_mean_naive",
+      "rmspe": 0.3304944128049018,
+      "rmse": 1934.3723917033917,
+      "mae": 1456.4352889431086,
+      "bias_pct": 7.039175392560184,
+      "n": 40282,
+      "origin": "2015-06-19"
+    },
+    {
+      "model": "seasonal_naive",
+      "rmspe": 0.2472763957978735,
+      "rmse": 1787.470160349437,
+      "mae": 1335.8566253744436,
+      "bias_pct": 3.3163140219128944,
+      "n": 40282,
+      "origin": "2015-06-19"
+    },
+    {
+      "model": "ridge_calendar",
+      "rmspe": 0.4533168298293976,
+      "rmse": 2737.6470871144206,
+      "mae": 1931.273163781168,
+      "bias_pct": 10.596996644735029,
+      "n": 40282,
+      "origin": "2015-06-19"
+    }
+  ],
+  "coverage_by_fold": {
+    "2015-04-18": {
+      "overall_coverage": 0.6828926065839179,
+      "overall_mean_width": 1664.7306773746177,
+      "by_week": [
+        {
+          "horizon_week": 1,
+          "coverage": 0.6288307051472776,
+          "mean_width": 1514.0326201425341,
+          "mean_width_pct_of_actual": 28.287052769196723,
+          "n": 6722
+        },
+        {
+          "horizon_week": 2,
+          "coverage": 0.6784571631709918,
+          "mean_width": 1885.8269015004166,
+          "mean_width_pct_of_actual": 21.9425349024067,
+          "n": 5626
+        },
+        {
+          "horizon_week": 3,
+          "coverage": 0.7764705882352941,
+          "mean_width": 1625.5874330489671,
+          "mean_width_pct_of_actual": 21.666116957140463,
+          "n": 6715
+        },
+        {
+          "horizon_week": 4,
+          "coverage": 0.5052351375332742,
+          "mean_width": 1388.0034209211517,
+          "mean_width_pct_of_actual": 22.82486028208161,
+          "n": 5635
+        },
+        {
+          "horizon_week": 5,
+          "coverage": 0.7853317465040167,
+          "mean_width": 1683.697589833141,
+          "mean_width_pct_of_actual": 23.103704169508624,
+          "n": 6722
+        },
+        {
+          "horizon_week": 6,
+          "coverage": 0.6957446808510638,
+          "mean_width": 1924.2722330480483,
+          "mean_width_pct_of_actual": 29.702967653248287,
+          "n": 5640
+        }
+      ]
+    },
+    "2015-05-30": {
+      "overall_coverage": 0.6719238921974362,
+      "overall_mean_width": 1624.7631810099713,
+      "by_week": [
+        {
+          "horizon_week": 1,
+          "coverage": 0.6301755548194766,
+          "mean_width": 1852.7206625808815,
+          "mean_width_pct_of_actual": 22.374215211294363,
+          "n": 6038
+        },
+        {
+          "horizon_week": 2,
+          "coverage": 0.7692307692307693,
+          "mean_width": 1463.2734188454162,
+          "mean_width_pct_of_actual": 24.774577831010113,
+          "n": 6721
+        },
+        {
+          "horizon_week": 3,
+          "coverage": 0.6818046456223943,
+          "mean_width": 1559.2014426814853,
+          "mean_width_pct_of_actual": 20.543044671826934,
+          "n": 6716
+        },
+        {
+          "horizon_week": 4,
+          "coverage": 0.7292348913367074,
+          "mean_width": 1164.4744096529614,
+          "mean_width_pct_of_actual": 21.11766310708255,
+          "n": 6718
+        },
+        {
+          "horizon_week": 5,
+          "coverage": 0.5341568685816341,
+          "mean_width": 2211.978340580893,
+          "mean_width_pct_of_actual": 28.334415667370607,
+          "n": 6719
+        },
+        {
+          "horizon_week": 6,
+          "coverage": 0.6826980345443716,
+          "mean_width": 1519.9387857175811,
+          "mean_width_pct_of_actual": 25.551817342493315,
+          "n": 6716
+        }
+      ]
+    },
+    "2015-06-19": {
+      "overall_coverage": 0.6839034804627377,
+      "overall_mean_width": 1678.2844040755756,
+      "by_week": [
+        {
+          "horizon_week": 1,
+          "coverage": 0.7296412088730088,
+          "mean_width": 1315.8801985007326,
+          "mean_width_pct_of_actual": 24.951564398165367,
+          "n": 6717
+        },
+        {
+          "horizon_week": 2,
+          "coverage": 0.5605654761904761,
+          "mean_width": 1976.1654061437557,
+          "mean_width_pct_of_actual": 25.24917422205435,
+          "n": 6720
+        },
+        {
+          "horizon_week": 3,
+          "coverage": 0.6593717433377996,
+          "mean_width": 1762.3216067052774,
+          "mean_width_pct_of_actual": 30.225822066778274,
+          "n": 6717
+        },
+        {
+          "horizon_week": 4,
+          "coverage": 0.725551580202743,
+          "mean_width": 1626.8597795981075,
+          "mean_width_pct_of_actual": 22.833333606176165,
+          "n": 6708
+        },
+        {
+          "horizon_week": 5,
+          "coverage": 0.7374068554396424,
+          "mean_width": 1456.421212401146,
+          "mean_width_pct_of_actual": 26.36576328264571,
+          "n": 6710
+        },
+        {
+          "horizon_week": 6,
+          "coverage": 0.6910581222056632,
+          "mean_width": 1931.8893551954893,
+          "mean_width_pct_of_actual": 26.294480978785213,
+          "n": 6710
+        }
+      ]
+    }
+  },
+  "conformal_factors": {
+    "target_coverage": 0.8,
+    "by_horizon_week": {
+      "1": 1.3,
+      "2": 2.5,
+      "3": 1.4,
+      "4": 1.3,
+      "5": 1.2,
+      "6": 1.5
+    },
+    "calibrated_on_origin": "2015-06-19"
+  },
+  "tuning_best_params": {
+    "num_leaves": 127,
+    "learning_rate": 0.03,
+    "min_child_samples": 40
+  },
+  "inventory_simulation": [
+    {
+      "policy": "median",
+      "stockout_cost_per_unit": 0.15,
+      "holding_cost_per_unit_day": 0.002,
+      "lead_time_days": 3,
+      "review_period_days": 7,
+      "stockout_units": 1879496.9,
+      "fill_rate": 0.9933,
+      "holding_unit_days": 1064693859.0,
+      "ending_inventory": 1267934.9,
+      "total_cost": 2411312.3
+    },
+    {
+      "policy": "median",
+      "stockout_cost_per_unit": 0.3,
+      "holding_cost_per_unit_day": 0.002,
+      "lead_time_days": 3,
+      "review_period_days": 7,
+      "stockout_units": 1879496.9,
+      "fill_rate": 0.9933,
+      "holding_unit_days": 1064693859.0,
+      "ending_inventory": 1267934.9,
+      "total_cost": 2693236.8
+    },
+    {
+      "policy": "median",
+      "stockout_cost_per_unit": 0.6,
+      "holding_cost_per_unit_day": 0.002,
+      "lead_time_days": 3,
+      "review_period_days": 7,
+      "stockout_units": 1879496.9,
+      "fill_rate": 0.9933,
+      "holding_unit_days": 1064693859.0,
+      "ending_inventory": 1267934.9,
+      "total_cost": 3257085.9
+    },
+    {
+      "policy": "q90_safety",
+      "stockout_cost_per_unit": 0.15,
+      "holding_cost_per_unit_day": 0.002,
+      "lead_time_days": 3,
+      "review_period_days": 7,
+      "stockout_units": 238852.5,
+      "fill_rate": 0.9992,
+      "holding_unit_days": 1433484088.3,
+      "ending_inventory": 8190740.2,
+      "total_cost": 2902796.0
+    },
+    {
+      "policy": "q90_safety",
+      "stockout_cost_per_unit": 0.3,
+      "holding_cost_per_unit_day": 0.002,
+      "lead_time_days": 3,
+      "review_period_days": 7,
+      "stockout_units": 238852.5,
+      "fill_rate": 0.9992,
+      "holding_unit_days": 1433484088.3,
+      "ending_inventory": 8190740.2,
+      "total_cost": 2938623.9
+    },
+    {
+      "policy": "q90_safety",
+      "stockout_cost_per_unit": 0.6,
+      "holding_cost_per_unit_day": 0.002,
+      "lead_time_days": 3,
+      "review_period_days": 7,
+      "stockout_units": 238852.5,
+      "fill_rate": 0.9992,
+      "holding_unit_days": 1433484088.3,
+      "ending_inventory": 8190740.2,
+      "total_cost": 3010279.7
+    }
+  ],
+  "submission_validation": {
+    "rows": 41088,
+    "closed_zero_rows": 5984,
+    "min_prediction_open": 1044.67,
+    "max_prediction": 30844.2
+  },
+  "fold_best_iters": {
+    "2015-04-18": {
+      "lightgbm": 357,
+      "xgboost": 161,
+      "q10": 684,
+      "q90": 360
+    },
+    "2015-05-30": {
+      "lightgbm": 1495,
+      "xgboost": 60,
+      "q10": 424,
+      "q90": 583
+    },
+    "2015-06-19": {
+      "lightgbm": 1498,
+      "xgboost": 122,
+      "q10": 595,
+      "q90": 241
+    }
+  },
+  "timing": {
+    "wall_clock_seconds": 1358.7,
+    "peak_memory_mb": 295.5,
+    "peak_phase_memory_mb": 1098,
+    "peak_memory_note": "orchestrator peak only; phases run isolated, largest phase worker peaked at 1098 MB (training log)"
+  },
+  "data_hashes": {
+    "train.csv": "05974e8860b45e27d111489dff90a97d3e80d5d18d19a16872a4ac145e6e3f5a",
+    "test.csv": "e75f79972de046d88c2fd55da19df627f5ca654aaf418090d4d30c60ea7dbe26",
+    "store.csv": "41fe2904834fdda6a740515870d5c6300c0843e30d4ca29a2097d12d91c00fb2"
+  }
+}

@@ -1,0 +1,7 @@
+-r requirements.txt
+pytest==9.0.3
+ruff==0.17.8
+httpx==0.28.1
+ipykernel==6.31.0
+nbconvert==7.17.2
+jupyter_client==8.10.0

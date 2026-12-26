@@ -1,0 +1,57 @@
+# Single source of truth for the experiment. Changing a value here changes
+# the run; the change shows up in git diff and in models/model_metadata.json.
+seed: 42
+horizon_days: 42            # competition-style 6-week-ahead horizon
+origins:                    # train <= origin, forecast the next 42 days
+  - "2015-04-18"
+  - "2015-05-30"
+  - "2015-06-19"            # last origin: final 42 days of train.csv
+origin_step_days: 28          # pooled direct-scheme origins every 4 weeks
+stop_origin_window_days: 42   # last origins before cutoff-horizon used for early stopping
+min_origin_offset_days: 120   # first sampled origin needs this much history
+quantile_levels: [0.10, 0.90]
+max_rounds: 1500
+xgboost_max_rounds: 1000   # comparison-model budget (depth/bin-capped)
+early_stopping_rounds: 100
+
+lightgbm:
+  objective: regression
+  num_leaves: 63
+  learning_rate: 0.05
+  min_child_samples: 40
+  subsample: 0.9
+  subsample_freq: 1
+  colsample_bytree: 0.8
+  reg_lambda: 1.0
+  n_jobs: 2
+  verbosity: -1
+
+xgboost:
+  objective: "reg:squarederror"
+  max_depth: 7
+  learning_rate: 0.08
+  subsample: 0.9
+  colsample_bytree: 0.8
+  reg_lambda: 1.0
+  tree_method: hist
+  max_bin: 128
+  enable_categorical: true
+  n_jobs: 2
+
+# Small documented search, scored on the FIRST origin's pre-origin tail
+# only (never on a validation block), then frozen for every fold.
+tuning_candidates:
+  - {num_leaves: 31, learning_rate: 0.05, min_child_samples: 40}
+  - {num_leaves: 63, learning_rate: 0.05, min_child_samples: 40}
+  - {num_leaves: 127, learning_rate: 0.03, min_child_samples: 40}
+  - {num_leaves: 63, learning_rate: 0.08, min_child_samples: 20}
+  - {num_leaves: 63, learning_rate: 0.05, min_child_samples: 100}
+  - {num_leaves: 31, learning_rate: 0.08, min_child_samples: 20}
+
+inventory:
+  lead_time_days: 3
+  review_period_days: 7
+  # Illustrative placeholder costs per euro of daily demand (the dataset
+  # has revenue, not unit margins). Sensitivity is reported, not hidden.
+  holding_cost_per_unit_day: 0.002
+  stockout_costs_per_unit: [0.15, 0.30, 0.60]

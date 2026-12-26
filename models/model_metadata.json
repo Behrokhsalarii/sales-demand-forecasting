@@ -1,0 +1,57 @@
+{
+  "scheme": "direct origin-frozen, pooled origins every 28 days",
+  "train_until": "2015-07-31",
+  "eval_origins": [
+    "2015-04-18",
+    "2015-05-30",
+    "2015-06-19"
+  ],
+  "chosen_rounds_final": {
+    "median": 1462,
+    "q10": 501,
+    "q90": 1476
+  },
+  "lgbm_params": {
+    "objective": "regression",
+    "num_leaves": 127,
+    "learning_rate": 0.03,
+    "min_child_samples": 40,
+    "subsample": 0.9,
+    "subsample_freq": 1,
+    "colsample_bytree": 0.8,
+    "reg_lambda": 1.0,
+    "n_jobs": 2,
+    "random_state": 42,
+    "verbosity": -1
+  },
+  "conformal_factors": {
+    "target_coverage": 0.8,
+    "by_horizon_week": {
+      "1": 1.3,
+      "2": 2.5,
+      "3": 1.4,
+      "4": 1.3,
+      "5": 1.2,
+      "6": 1.5
+    },
+    "calibrated_on_origin": "2015-06-19"
+  },
+  "submission_validation": {
+    "rows": 41088,
+    "closed_zero_rows": 5984,
+    "min_prediction_open": 1044.67,
+    "max_prediction": 30844.2
+  },
+  "versions": {
+    "python": "3.13.18",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "lightgbm": "4.7.0",
+    "xgboost": "3.5.0"
+  },
+  "data_hashes": {
+    "train.csv": "05974e8860b45e27d111489dff90a97d3e80d5d18d19a16872a4ac145e6e3f5a",
+    "test.csv": "e75f79972de046d88c2fd55da19df627f5ca654aaf418090d4d30c60ea7dbe26",
+    "store.csv": "41fe2904834fdda6a740515870d5c6300c0843e30d4ca29a2097d12d91c00fb2"
+  }
+}
